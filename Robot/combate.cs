@@ -10,7 +10,5 @@ public class Combate : IComportamento
 
         if(num <= 5)
             robot.Comportamento = new Hackeado();
-        else
-            robot.Comportamento = new Combate();
     }
 }

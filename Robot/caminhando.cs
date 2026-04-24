@@ -13,8 +13,6 @@ public class Caminhando : IComportamento
             robot.Comportamento = new Combate();
         else if(num <= 5)
             robot.Comportamento = new Hackeado();
-        else
-            robot.Comportamento = new Caminhando();
     }
     
 }
