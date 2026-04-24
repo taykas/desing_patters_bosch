@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\disrct\\Desktop\\Robot\\Robot.csproj": {}
+    "C:\\Users\\disrct\\Desktop\\desing_patters_bosch\\Robot\\Robot.csproj": {}
   },
   "projects": {
-    "C:\\Users\\disrct\\Desktop\\Robot\\Robot.csproj": {
+    "C:\\Users\\disrct\\Desktop\\desing_patters_bosch\\Robot\\Robot.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\disrct\\Desktop\\Robot\\Robot.csproj",
+        "projectUniqueName": "C:\\Users\\disrct\\Desktop\\desing_patters_bosch\\Robot\\Robot.csproj",
         "projectName": "Robot",
-        "projectPath": "C:\\Users\\disrct\\Desktop\\Robot\\Robot.csproj",
+        "projectPath": "C:\\Users\\disrct\\Desktop\\desing_patters_bosch\\Robot\\Robot.csproj",
         "packagesPath": "C:\\Users\\disrct\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\disrct\\Desktop\\Robot\\obj\\",
+        "outputPath": "C:\\Users\\disrct\\Desktop\\desing_patters_bosch\\Robot\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\disrct\\AppData\\Roaming\\NuGet\\NuGet.Config"

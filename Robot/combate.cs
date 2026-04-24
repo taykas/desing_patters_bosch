@@ -1,14 +1,16 @@
+using Robot_;
+
 public class Combate : IComportamento
 {
-     public IComportamento Probabilidade()
+     public void Probabilidade(Robot robot)
     {
         Console.WriteLine("Combate...");
 
         int num = Random.Shared.Next(0, 100);
 
         if(num <= 5)
-            return new Hackeado();
+            robot.Comportamento = new Hackeado();
         else
-            return new Combate();
+            robot.Comportamento = new Combate();
     }
 }

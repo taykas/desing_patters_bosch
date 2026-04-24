@@ -1,8 +1,10 @@
+using Robot_;
+
 public class Hackeado : IComportamento
 {
-    public IComportamento Probabilidade()
+    public void Probabilidade(Robot robot)
     {
         Console.WriteLine("HaCkEaDO");
-        return new Hackeado();
+        robot.Comportamento = new Hackeado();
     }
 }

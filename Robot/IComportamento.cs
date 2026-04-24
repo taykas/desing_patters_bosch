@@ -1,4 +1,6 @@
+using Robot_;
+
 public interface IComportamento
 {
-    IComportamento Probabilidade();
+    void Probabilidade(Robot robot);
 }

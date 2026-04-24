@@ -1,12 +1,11 @@
 
-
 namespace Robot_;
 
 public class Robot(IComportamento comportamento)
 {
     public IComportamento Comportamento {get;set;} = comportamento;
-    public IComportamento Agir()
+    public void Agir()
     {
-        return  new Caminhando();
+        Comportamento.Probabilidade(this);
     }
 }

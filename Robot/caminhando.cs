@@ -1,6 +1,8 @@
+using Robot_;
+
 public class Caminhando : IComportamento
 {
-    public IComportamento Probabilidade()
+    public void Probabilidade(Robot robot)
     {
         Console.WriteLine("Caminhando...");
         
@@ -8,11 +10,11 @@ public class Caminhando : IComportamento
 
 
         if(num > 5 && num <= 20)
-            return new Combate();
+            robot.Comportamento = new Combate();
         else if(num <= 5)
-            return new Hackeado();
+            robot.Comportamento = new Hackeado();
         else
-            return new Caminhando();
+            robot.Comportamento = new Caminhando();
     }
     
 }
